@@ -1,0 +1,21 @@
+# Credenciais
+/kaggle.json
+*.json
+
+# Dados, resultados e caches
+/dados/
+/resultados/
+/cache/
+/vendor/TrajectGuard/
+
+# Ambientes virtuais
+.venv/
+.venv-attack/
+
+# Bytecode Python
+__pycache__/
+*.pyc
+*.pyo
+
+.vscode
+.devcontainer
